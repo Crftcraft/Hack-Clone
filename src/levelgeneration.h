@@ -1,0 +1,3 @@
+#ifndef LEVELGENERATION_H
+#define LEVELGENERATION_H
+#endif
