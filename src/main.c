@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <ncurses.h>
 #include "interface.h"
-
+#include "levelgeneration.h"
 
 int main() {
 initialize();
