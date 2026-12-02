@@ -72,4 +72,3 @@ typedef struct {
 } Monster;
 #endif
 
- int calculate_monster_level(int base_level, int level_diff, int player_level)
