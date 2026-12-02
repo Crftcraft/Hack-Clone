@@ -7,7 +7,7 @@
     if (level_diff < base_level)
     { monster_level -= 1;}
     else if (level_diff > base_level)
-    { monster_level += (level_depth - base_level) / 5;}
+    { monster_level += (level_diff - base_level) / 5;}
 
     if (player_level > base_level)
     { monster_level += (player_level - base_level) / 4;}
